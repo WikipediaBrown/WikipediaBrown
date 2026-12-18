@@ -141,6 +141,8 @@ class Doc:
             opts.layout_features = ["kern", "liga"]
             opts.name_IDs = []
             opts.notdef_outline = True
+            opts.hinting = False          # browsers ignore hints at these sizes
+            opts.drop_tables += ["meta"]
             ft = TTFont(FONTS / FONT_FILES[font], recalcTimestamp=False)  # stable output
             sub = subset.Subsetter(opts)
             sub.populate(text="".join(sorted(chars)) + " ")
@@ -200,7 +202,7 @@ def fleet(d: Doc, t: dict, x0: float, y0: float):
 
 def hero(theme: str):
     t = THEMES[theme]
-    H = 430
+    H = 356
     d = Doc(W, H, f'{HERO["name"]}. {HERO["lede"]} {HERO["shipped"]}')
     d.text(0, 92, HERO["name"], "bold", 76, t["fg"], spacing=-1.6)
     y = 156
