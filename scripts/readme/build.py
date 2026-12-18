@@ -63,10 +63,6 @@ VENTURES = [
      "A financial research terminal for AI agents. Screen insider purchases, news "
      "exposure and futures positioning from the agent you already use.",
      "deep.navy"),
-    ("spooktacular", "Spooktacular", "Virtualization, open source",
-     "Create, run and manage macOS virtual machines on Apple Silicon from the "
-     "command line. MIT-licensed.",
-     "spooktacular.io"),
     ("orbitkit", "OrbitKit", "App publishing",
      "Hosted privacy policy, support and deletion pages, AASA and assetlinks.json "
      "for iOS and Android apps.",
@@ -74,6 +70,10 @@ VENTURES = [
 ]
 
 OPEN_SOURCE = [
+    ("spooktacular", "Spooktacular", "Virtualization",
+     "Create, run and manage macOS virtual machines on Apple Silicon from the "
+     "command line. MIT-licensed.",
+     "spooktacular.io"),
     ("napkin", "napkin", "Swift framework",
      "Apps as a tree of isolated, composable units. Uber's RIBs pattern, rebuilt "
      "for Swift Concurrency.",
