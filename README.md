@@ -27,7 +27,7 @@ Shipped at **Capital One** · **Uber** · **Robinhood** · **Apple** · **Amazon
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" width="33%" valign="top">
 
 #### [Spooky Labs](https://spookylabs.ai)
 
@@ -36,18 +36,16 @@ A team of AI agents that interviews you, writes the PRD and, once you sign it of
 [![spookylabs.ai](badges/spookylabs.svg)](https://spookylabs.ai)
 
 </td>
-<td width="50%" valign="top">
+<td colspan="2" width="33%" valign="top">
 
-#### [Spooktacular](https://spooktacular.io)
+#### [Qynt Labs](https://qyntlabs.ai)
 
-Create, run, and manage macOS virtual machines on Apple Silicon from the command line. Open source, MIT-licensed, **424 tests.**
+Operating infrastructure for AI trading agents. Independent trading models are built, independently verified, and distributed to self-directed investors through regulated brokerage infrastructure.
 
-[![spooktacular.io](badges/spooktacular.svg)](https://spooktacular.io)
+[![qyntlabs.ai](badges/qyntlabs.svg)](https://qyntlabs.ai)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td colspan="2" width="33%" valign="top">
 
 #### [deep.navy](https://deep.navy)
 
@@ -56,7 +54,18 @@ A financial research terminal for AI agents. Find companies exposed to a news ev
 [![deep.navy](badges/deepnavy.svg)](https://deep.navy)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="3" width="50%" valign="top">
+
+#### [Spooktacular](https://spooktacular.io)
+
+Create, run, and manage macOS virtual machines on Apple Silicon from the command line. Open source, MIT-licensed, **424 tests.**
+
+[![spooktacular.io](badges/spooktacular.svg)](https://spooktacular.io)
+
+</td>
+<td colspan="3" width="50%" valign="top">
 
 #### [OrbitKit](https://orbitkit.io)
 
