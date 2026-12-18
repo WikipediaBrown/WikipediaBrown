@@ -7,7 +7,7 @@
 
 <a href="https://wikipediabrown.dev">
   <img alt="Wikipedia Brown — Software Engineer"
-       src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2400&pause=700&color=00F2B0&center=true&vCenter=true&width=760&height=60&lines=Wikipedia+Brown;Software+Engineer;Apple+Silicon+%E2%80%94+at+scale;Swift+%C2%B7+iOS+%C2%B7+macOS+%C2%B7+AWS" />
+       src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2400&pause=700&color=00F2B0&center=true&vCenter=true&width=760&height=60&lines=Wikipedia+Brown;Software+Engineer;Apple+Silicon+%E2%80%94+at+scale;Objectively+funny;Swift+%C2%B7+iOS+%C2%B7+macOS+%C2%B7+AWS" />
 </a>
 
 <br/>
@@ -19,24 +19,60 @@
 
 ---
 
-I design and build [CI/CD](https://fastlane.tools/), [MDM](https://support.apple.com/guide/deployment/intro-to-mdm-profiles-depc0aadd3fe/web), [AI/ML](https://developer.apple.com/machine-learning/), [VDI](https://developer.apple.com/documentation/virtualization), and [CUA](https://openai.com/index/computer-using-agent/) systems customers use to run fleets of Macs on Apple Silicon. After hours: iOS apps, macOS tools, and open-source Swift.
+Software engineer, objectively funny. I design and build [CI/CD](https://fastlane.tools/), [MDM](https://support.apple.com/guide/deployment/intro-to-mdm-profiles-depc0aadd3fe/web), [AI/ML](https://developer.apple.com/machine-learning/), [VDI](https://developer.apple.com/documentation/virtualization), and [CUA](https://openai.com/index/computer-using-agent/) systems customers use to run fleets of Macs on Apple Silicon. After hours: iOS apps, macOS tools, and open-source Swift.
 
 Shipped at **Capital One** · **Uber** · **Robinhood** · **Apple** · **Amazon Web Services**.
 
-### Currently shipping
+### Ventures
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-#### [Spooktacular](https://spooktacular.app/)
+#### [Spooky Labs](https://spookylabs.ai)
 
-Open-source macOS VM manager for Apple Silicon. Ephemeral runner pools, warm-pool scrub validation, Kubernetes orchestration. **424 tests, MIT-licensed.**
+A team of AI agents that interviews you, writes the PRD and, once you sign it off, delivers reviewed and tested pull requests in your GitHub repositories.
 
-[![spooktacular.app](badges/spooktacular.svg)](https://spooktacular.app/)
+[![spookylabs.ai](badges/spookylabs.svg)](https://spookylabs.ai)
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+#### [Spooktacular](https://spooktacular.io)
+
+Create, run, and manage macOS virtual machines on Apple Silicon from the command line. Open source, MIT-licensed, **424 tests.**
+
+[![spooktacular.io](badges/spooktacular.svg)](https://spooktacular.io)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [deep.navy](https://deep.navy)
+
+A financial research terminal for AI agents. Find companies exposed to a news event, screen insider purchases, and check energy inventories or futures positioning from the agent you already use.
+
+[![deep.navy](badges/deepnavy.svg)](https://deep.navy)
+
+</td>
+<td width="50%" valign="top">
+
+#### [OrbitKit](https://orbitkit.io)
+
+App publishing infrastructure for iOS and Android. Hosts your privacy policy, support and deletion pages, AASA and assetlinks.json. From $5/mo.
+
+[![orbitkit.io](badges/orbitkit.svg)](https://orbitkit.io)
+
+</td>
+</tr>
+</table>
+
+### Open source
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 #### [napkin](https://getnapkin.to)
 
@@ -45,7 +81,7 @@ A Swift 6.2 framework for building apps as a tree of isolated, composable units.
 [![getnapkin.to](badges/napkin.svg)](https://getnapkin.to)
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 #### [SFSymbolsKit](https://sfsymbolskit.com)
 
