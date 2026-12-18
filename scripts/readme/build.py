@@ -42,9 +42,8 @@ THEMES = {
 
 HERO = dict(
     name="Wikipedia Brown",
-    lede=("Software engineer, objectively funny. I build the systems that run "
-          "fleets of Macs on Apple Silicon: CI/CD, device management, machine "
-          "learning, virtual desktops and computer-using agents."),
+    lede=("Software engineer and objectively funny. I build the systems that run "
+          "fleets of Macs on AWS: Agentic AI, AWS Mac, macOS & iOS and Finance."),
     shipped="Shipped at Capital One, Uber, Robinhood, Apple and AWS.",
     caption="Apple Silicon hosts, two macOS VMs each",
 )
