@@ -47,7 +47,11 @@
     now: '/#now', blog: '/blog/', contact: '/contact/',
   };
   const PROJECTS = {
-    spooktacular: 'https://spooktacular.app/',
+    spooktacular: 'https://spooktacular.io',
+    spookylabs: 'https://spookylabs.ai',
+    qyntlabs: 'https://qyntlabs.ai',
+    deepnavy: 'https://deep.navy',
+    orbitkit: 'https://orbitkit.io',
     napkin: 'https://getnapkin.to',
     sfsymbolskit: 'https://sfsymbolskit.com',
   };
@@ -59,7 +63,7 @@
         ['help', 'this list'],
         ['ls', 'what’s around here'],
         ['cd <page>', 'home · about · work · now · blog · contact'],
-        ['open <project>', 'spooktacular · napkin · sfsymbolskit'],
+        ['open <project>', 'spookylabs · qyntlabs · deepnavy · orbitkit · spooktacular · napkin · sfsymbolskit'],
         ['whoami', 'the short version'],
         ['gh', 'open GitHub'],
         ['joke', 'he is, allegedly, a funny man'],
@@ -69,7 +73,7 @@
     },
     ls() {
       print('pages/      about  work  now  blog  contact');
-      print('projects/   spooktacular  napkin  sfsymbolskit');
+      print('projects/   spookylabs  qyntlabs  deepnavy  orbitkit  spooktacular  napkin  sfsymbolskit');
       print("type  cd blog  or  open napkin");
     },
     whoami() {
