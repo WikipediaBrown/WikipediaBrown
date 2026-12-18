@@ -151,9 +151,9 @@ class Doc:
             opts.layout_features = ["kern", "liga"]
             opts.name_IDs = []
             opts.notdef_outline = True
-            ft = TTFont(FONTS / FONT_FILES[font])
+            ft = TTFont(FONTS / FONT_FILES[font], recalcTimestamp=False)  # stable output
             sub = subset.Subsetter(opts)
-            sub.populate(text="".join(chars) + " ")
+            sub.populate(text="".join(sorted(chars)) + " ")
             sub.subset(ft)
             buf = io.BytesIO()
             ft.flavor = "woff2"
@@ -193,7 +193,7 @@ def arrow_link(d: Doc, x, y, label, t, size=20):
 # --------------------------------------------------------------------------
 def hero(theme: str):
     t = THEMES[theme]
-    W, H = 1200, 500
+    W, H = 1200, 530
     label = (f"{HERO['first']} {HERO['last']}. {' '.join(HERO['lede'])} "
              f"{HERO['tags']}. {HERO['shipped']}.")
     d = Doc(W, H, label)
@@ -234,8 +234,8 @@ def hero(theme: str):
 
     for i, line in enumerate(HERO["lede"]):
         d.text(x, 396 + i * 34, line, "body", 25, t["fg2"])
-    d.raw(f'<line x1="{x}" y1="460" x2="{W - 72}" y2="460" stroke="{t["line"]}"/>')
-    d.text(x, 484, HERO["shipped"], "mono", 15, t["fg3"], spacing=1.2, upper=True)
+    d.raw(f'<line x1="{x}" y1="466" x2="{W - 72}" y2="466" stroke="{t["line"]}"/>')
+    d.text(x, 494, HERO["shipped"], "mono", 15, t["fg3"], spacing=1.2, upper=True)
     save(d, "hero", theme)
 
 
