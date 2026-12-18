@@ -72,7 +72,16 @@ App publishing infrastructure for iOS and Android. Hosts your privacy policy, su
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+
+#### [Spooktacular](https://github.com/Spooky-Labs/spooktacular)
+
+macOS VMs on Apple Silicon. Start, list and SSH into background VMs from your terminal. Built in Swift on Apple's Virtualization framework. MIT-licensed.
+
+[![Spooky-Labs/spooktacular](badges/github.svg)](https://github.com/Spooky-Labs/spooktacular)
+
+</td>
+<td width="33%" valign="top">
 
 #### [napkin](https://getnapkin.to)
 
@@ -81,7 +90,7 @@ A Swift 6.2 framework for building apps as a tree of isolated, composable units.
 [![getnapkin.to](badges/napkin.svg)](https://getnapkin.to)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 #### [SFSymbolsKit](https://sfsymbolskit.com)
 
