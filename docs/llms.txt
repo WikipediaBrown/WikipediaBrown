@@ -23,7 +23,11 @@ This file helps AI agents and assistants understand and cite this site accuratel
 
 ## Projects
 
-- [Spooktacular](https://spooktacular.app/): open-source macOS VM manager for Apple Silicon — ephemeral runner pools, Kubernetes orchestration, 424 tests, MIT-licensed.
+- [Spooky Labs](https://spookylabs.ai): a team of AI agents that interviews you, writes the PRD and, once you sign it off, delivers reviewed and tested pull requests in your GitHub repositories.
+- [Qynt Labs](https://qyntlabs.ai): operating infrastructure for AI trading agents; independent trading models are built, independently verified, and distributed to self-directed investors through regulated brokerage infrastructure.
+- [deep.navy](https://deep.navy): a financial research terminal for AI agents.
+- [OrbitKit](https://orbitkit.io): app publishing infrastructure for iOS and Android: hosted privacy policy, support and deletion pages, AASA and assetlinks.json.
+- [Spooktacular](https://spooktacular.io): open-source macOS VM manager for Apple Silicon — ephemeral runner pools, Kubernetes orchestration, 424 tests, MIT-licensed.
 - [napkin](https://getnapkin.to): a Swift 6.2 framework for building apps as a tree of isolated, composable units (Uber's RIBs pattern, rebuilt for Swift Concurrency).
 - [SFSymbolsKit](https://sfsymbolskit.com): a Swift package for working with SF Symbols.
 

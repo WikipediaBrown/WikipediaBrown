@@ -6,8 +6,7 @@
 <div align="center">
 
 <a href="https://wikipediabrown.dev">
-  <img alt="Wikipedia Brown — Software Engineer"
-       src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2400&pause=700&color=00F2B0&center=true&vCenter=true&width=760&height=60&lines=Wikipedia+Brown;Software+Engineer;Apple+Silicon+%E2%80%94+at+scale;Objectively+funny;Swift+%C2%B7+iOS+%C2%B7+macOS+%C2%B7+AWS" />
+  <img alt="Wikipedia Brown — Software Engineer" src="badges/banner.svg" width="760" height="60" />
 </a>
 
 <br/>
@@ -27,7 +26,7 @@ Shipped at **Capital One** · **Uber** · **Robinhood** · **Apple** · **Amazon
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" width="33%" valign="top">
 
 #### [Spooky Labs](https://spookylabs.ai)
 
@@ -36,18 +35,16 @@ A team of AI agents that interviews you, writes the PRD and, once you sign it of
 [![spookylabs.ai](badges/spookylabs.svg)](https://spookylabs.ai)
 
 </td>
-<td width="50%" valign="top">
+<td colspan="2" width="33%" valign="top">
 
-#### [Spooktacular](https://spooktacular.io)
+#### [Qynt Labs](https://qyntlabs.ai)
 
-Create, run, and manage macOS virtual machines on Apple Silicon from the command line. Open source, MIT-licensed, **424 tests.**
+Operating infrastructure for AI trading agents. Independent trading models are built, independently verified, and distributed to self-directed investors through regulated brokerage infrastructure.
 
-[![spooktacular.io](badges/spooktacular.svg)](https://spooktacular.io)
+[![qyntlabs.ai](badges/qyntlabs.svg)](https://qyntlabs.ai)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td colspan="2" width="33%" valign="top">
 
 #### [deep.navy](https://deep.navy)
 
@@ -56,7 +53,18 @@ A financial research terminal for AI agents. Find companies exposed to a news ev
 [![deep.navy](badges/deepnavy.svg)](https://deep.navy)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="3" width="50%" valign="top">
+
+#### [Spooktacular](https://spooktacular.io)
+
+Create, run, and manage macOS virtual machines on Apple Silicon from the command line. Open source, MIT-licensed, **424 tests.**
+
+[![spooktacular.io](badges/spooktacular.svg)](https://spooktacular.io)
+
+</td>
+<td colspan="3" width="50%" valign="top">
 
 #### [OrbitKit](https://orbitkit.io)
 
@@ -72,7 +80,16 @@ App publishing infrastructure for iOS and Android. Hosts your privacy policy, su
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+
+#### [Spooktacular](https://github.com/Spooky-Labs/spooktacular)
+
+macOS VMs on Apple Silicon. Start, list and SSH into background VMs from your terminal. Built in Swift on Apple's Virtualization framework. MIT-licensed.
+
+[![Spooky-Labs/spooktacular](badges/github.svg)](https://github.com/Spooky-Labs/spooktacular)
+
+</td>
+<td width="33%" valign="top">
 
 #### [napkin](https://getnapkin.to)
 
@@ -81,7 +98,7 @@ A Swift 6.2 framework for building apps as a tree of isolated, composable units.
 [![getnapkin.to](badges/napkin.svg)](https://getnapkin.to)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 #### [SFSymbolsKit](https://sfsymbolskit.com)
 
@@ -93,22 +110,17 @@ A small Swift package for working with SF Symbols. Extensions on `String`, `UIIm
 </tr>
 </table>
 
-### The stats
+### Writing
 
-<div align="center">
+- **[What an AI Agent Actually Is](https://wikipediabrown.dev/blog/what-an-ai-agent-actually-is/)**: the five parts every agent is made of: driver, parser, tools, environment, context management.
+- **[The Agent Landscape](https://wikipediabrown.dev/blog/the-agent-landscape/)**: why there is no perfect agent, how tools and skills differ, and how agents compose into a system.
+- **[Agents Are Products](https://wikipediabrown.dev/blog/agents-are-products/)**: the model inside is a commodity; human judgment is the part you can't commoditize.
+- **[Judge the Path, Not the Output](https://wikipediabrown.dev/blog/judge-the-path-not-the-output/)**: evaluate a non-deterministic agent by its tool calls and workspace state, not the final artifact.
+- **[Why I Ask Swift Engineers to Build Autocomplete](https://wikipediabrown.dev/blog/why-i-ask-swift-engineers-to-build-autocomplete/)**: tries, Swift value semantics, and what O(1) space honestly means.
 
-<a href="https://github.com/WikipediaBrown">
-  <img alt="GitHub metrics for @WikipediaBrown — activity, languages, and a year of contributions"
-       src="./github-metrics.svg" width="100%" />
-</a>
-
-<sub>Refreshed daily by GitHub Actions — generated and committed to this repo, so it always loads.</sub>
-
-</div>
+[All writing at wikipediabrown.dev →](https://wikipediabrown.dev/blog/)
 
 ### Certifications
 
-| | Credential | Verify |
-|---|---|---|
-| ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white&labelColor=0B0C0E) | **AWS Certified AI Practitioner** | [Credly ↗](https://www.credly.com/badges/3ca88eef-4a27-4623-af70-ab9df1c46f34) |
-| ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white&labelColor=0B0C0E) | **AWS Certified Cloud Practitioner** | [Credly ↗](https://www.credly.com/badges/dffecc92-f656-4742-af20-add54d9c3634) |
+- **AWS Certified AI Practitioner** · [Verify on Credly ↗](https://www.credly.com/badges/3ca88eef-4a27-4623-af70-ab9df1c46f34)
+- **AWS Certified Cloud Practitioner** · [Verify on Credly ↗](https://www.credly.com/badges/dffecc92-f656-4742-af20-add54d9c3634)

@@ -28,8 +28,8 @@ layout: default
 
   <ul class="hero__cues" aria-label="Currently">
     <li><span class="cue-label">At work</span><span class="cue-val"><a href="https://aws.amazon.com/ec2/instance-types/mac/" rel="noopener" target="_blank">Mac fleets</a>, <a href="https://developer.apple.com/documentation/apple-silicon" rel="noopener" target="_blank">Apple Silicon</a>, <a href="https://developer.apple.com/machine-learning/" rel="noopener" target="_blank">AI/ML</a></span></li>
-    <li><span class="cue-label">Open source</span><span class="cue-val"><a href="https://getnapkin.to" rel="noopener" target="_blank">napkin</a> · <a href="https://sfsymbolskit.com" rel="noopener" target="_blank">SFSymbolsKit</a> · <a href="https://spooktacular.app/" rel="noopener" target="_blank">Spooktacular</a></span></li>
-    <li><span class="cue-label">Shipping</span><span class="cue-val"><a href="https://spooktacular.app/" rel="noopener" target="_blank">Spooktacular</a> for <a href="https://developer.apple.com/documentation/apple-silicon" rel="noopener" target="_blank">Apple Silicon</a></span></li>
+    <li><span class="cue-label">Open source</span><span class="cue-val"><a href="https://getnapkin.to" rel="noopener" target="_blank">napkin</a> · <a href="https://sfsymbolskit.com" rel="noopener" target="_blank">SFSymbolsKit</a> · <a href="https://github.com/Spooky-Labs/spooktacular" rel="noopener" target="_blank">Spooktacular</a></span></li>
+    <li><span class="cue-label">Ventures</span><span class="cue-val"><a href="https://spookylabs.ai" rel="noopener" target="_blank">Spooky Labs</a> · <a href="https://qyntlabs.ai" rel="noopener" target="_blank">Qynt Labs</a> · <a href="https://deep.navy" rel="noopener" target="_blank">deep.navy</a> · <a href="https://orbitkit.io" rel="noopener" target="_blank">OrbitKit</a></span></li>
     <li><span class="cue-label">Reading</span><span class="cue-val"><a href="https://www.amazon.com/Real-War-Richard-Library-Editions-ebook/dp/B00AHE248A" rel="noopener" target="_blank"><em>The Real War</em>, Richard Nixon</a></span></li>
   </ul>
 
@@ -87,7 +87,10 @@ layout: default
       <p>
         After hours I build open-source Swift projects &mdash;
         <em>napkin</em>, <em>SFSymbolsKit</em>, and <em>Spooktacular</em>,
-        a macOS virtual machine (VM) manager &mdash; and I write.
+        a macOS virtual machine (VM) manager &mdash; and I write. I also
+        run a small family of ventures: <em>Spooky Labs</em>,
+        <em>Qynt Labs</em>, <em>deep.navy</em>, <em>OrbitKit</em>, and
+        <em>Spooktacular</em>.
       </p>
       <p>
         Right now I'm building <em>distributed agentic systems</em>:
@@ -136,9 +139,44 @@ layout: default
   <div class="section__head">
     <span class="section__num">№ 02</span>
     <h2 id="work-h" class="section__title">Selected <em>Work</em></h2>
-    <span class="section__kicker">Three projects worth showing today.</span>
+    <span class="section__kicker">Five ventures and three open-source projects.</span>
   </div>
 
+  <h3 class="work__group">Ventures</h3>
+  <ul class="ventures">
+    <li class="venture">
+      <p class="venture__meta">AI · Software delivery</p>
+      <h4 class="venture__title">Spooky Labs</h4>
+      <p class="venture__desc">A team of AI agents that interviews you, writes the PRD and, once you sign it off, delivers reviewed and tested pull requests in your GitHub repositories.</p>
+      <a class="work__link" href="https://spookylabs.ai" rel="noopener" target="_blank" aria-label="Spooky Labs site">spookylabs.ai&nbsp;↗</a>
+    </li>
+    <li class="venture">
+      <p class="venture__meta">AI · Trading infrastructure</p>
+      <h4 class="venture__title">Qynt Labs</h4>
+      <p class="venture__desc">Operating infrastructure for AI trading agents. Independent trading models are built, independently verified, and distributed to self-directed investors through regulated brokerage infrastructure.</p>
+      <a class="work__link" href="https://qyntlabs.ai" rel="noopener" target="_blank" aria-label="Qynt Labs site">qyntlabs.ai&nbsp;↗</a>
+    </li>
+    <li class="venture">
+      <p class="venture__meta">AI · Financial research</p>
+      <h4 class="venture__title">deep.navy</h4>
+      <p class="venture__desc">A financial research terminal for AI agents. Find companies exposed to a news event, screen insider purchases, and check energy inventories or futures positioning from the agent you already use.</p>
+      <a class="work__link" href="https://deep.navy" rel="noopener" target="_blank" aria-label="deep.navy site">deep.navy&nbsp;↗</a>
+    </li>
+    <li class="venture">
+      <p class="venture__meta">macOS · Open source</p>
+      <h4 class="venture__title">Spooktacular</h4>
+      <p class="venture__desc">Create, run, and manage macOS virtual machines on Apple Silicon from the command line. MIT-licensed, 424 tests.</p>
+      <a class="work__link" href="https://spooktacular.io" rel="noopener" target="_blank" aria-label="Spooktacular site">spooktacular.io&nbsp;↗</a>
+    </li>
+    <li class="venture">
+      <p class="venture__meta">iOS &amp; Android · Publishing</p>
+      <h4 class="venture__title">OrbitKit</h4>
+      <p class="venture__desc">App publishing infrastructure. Hosts your privacy policy, support and deletion pages, AASA and assetlinks.json. From $5/mo.</p>
+      <a class="work__link" href="https://orbitkit.io" rel="noopener" target="_blank" aria-label="OrbitKit site">orbitkit.io&nbsp;↗</a>
+    </li>
+  </ul>
+
+  <h3 class="work__group">Open source</h3>
   <ol class="work__list">
     <li class="work__item">
       <span class="work__index">01</span>
@@ -147,7 +185,7 @@ layout: default
         <p class="work__meta">macOS · Open Source</p>
         <p class="work__desc">An open-source macOS VM manager for Apple Silicon: ephemeral runner pools, warm-pool scrub validation, Kubernetes orchestration. One box delivers two Macs' worth of CI capacity. 424 tests, MIT-licensed.</p>
       </div>
-      <a class="work__link" href="https://spooktacular.app/" rel="noopener" target="_blank" aria-label="Spooktacular site">spooktacular.app&nbsp;↗</a>
+      <a class="work__link" href="https://github.com/Spooky-Labs/spooktacular" rel="noopener" target="_blank" aria-label="Spooktacular on GitHub">GitHub&nbsp;↗</a>
     </li>
 
     <li class="work__item">

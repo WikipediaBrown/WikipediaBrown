@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="60" viewBox="0 0 760 60" role="img" aria-label="Wikipedia Brown. Software Engineer. Apple Silicon at scale. Objectively funny. AI, AWS, macOS, Swift.">
+  <title>Wikipedia Brown. Software Engineer. Apple Silicon at scale. Objectively funny. AI, AWS, macOS, Swift.</title>
+  <g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="28" font-weight="700" fill="#00F2B0">
+  <text x="380" y="30" text-anchor="middle" dominant-baseline="central" opacity="1">Wikipedia Brown
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.1708;0.2000;1.0000" values="1;1;0;0"/>
+    <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.1708;0.2000;1.0000" values="0 0;0 0;0 6;0 6"/>
+  </text>
+  <text x="380" y="30" text-anchor="middle" dominant-baseline="central" opacity="0">Software Engineer
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.2000;0.2292;0.3708;0.4000;1.0000" values="0;0;1;1;0;0"/>
+    <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.2000;0.2292;0.3708;0.4000;1.0000" values="0 6;0 6;0 0;0 0;0 6;0 6"/>
+  </text>
+  <text x="380" y="30" text-anchor="middle" dominant-baseline="central" opacity="0">Apple Silicon — at scale
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4292;0.5708;0.6000;1.0000" values="0;0;1;1;0;0"/>
+    <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.4000;0.4292;0.5708;0.6000;1.0000" values="0 6;0 6;0 0;0 0;0 6;0 6"/>
+  </text>
+  <text x="380" y="30" text-anchor="middle" dominant-baseline="central" opacity="0">Objectively funny
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.6000;0.6292;0.7708;0.8000;1.0000" values="0;0;1;1;0;0"/>
+    <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.6000;0.6292;0.7708;0.8000;1.0000" values="0 6;0 6;0 0;0 0;0 6;0 6"/>
+  </text>
+  <text x="380" y="30" text-anchor="middle" dominant-baseline="central" opacity="0">AI · AWS · macOS · Swift
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.8000;0.8292;0.9708;1.0000" values="0;0;1;1;0"/>
+    <animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.8000;0.8292;0.9708;1.0000" values="0 6;0 6;0 0;0 0;0 6"/>
+  </text>
+  </g>
+</svg>
