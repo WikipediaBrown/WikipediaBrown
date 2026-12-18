@@ -122,7 +122,5 @@ A small Swift package for working with SF Symbols. Extensions on `String`, `UIIm
 
 ### Certifications
 
-| | Credential | Verify |
-|---|---|---|
-| ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white&labelColor=0B0C0E) | **AWS Certified AI Practitioner** | [Credly ↗](https://www.credly.com/badges/3ca88eef-4a27-4623-af70-ab9df1c46f34) |
-| ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white&labelColor=0B0C0E) | **AWS Certified Cloud Practitioner** | [Credly ↗](https://www.credly.com/badges/dffecc92-f656-4742-af20-add54d9c3634) |
+- **AWS Certified AI Practitioner** · [Verify on Credly ↗](https://www.credly.com/badges/3ca88eef-4a27-4623-af70-ab9df1c46f34)
+- **AWS Certified Cloud Practitioner** · [Verify on Credly ↗](https://www.credly.com/badges/dffecc92-f656-4742-af20-add54d9c3634)
